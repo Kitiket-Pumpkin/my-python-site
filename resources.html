@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PythonStart - Полезные ресурсы</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%);
+            color: #14532d;
+        }
+        .navbar {
+            background: #064e3b;
+            padding: 1rem 2rem;
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+        .logo h1 {
+            color: #facc15;
+        }
+        .nav-links {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+        .nav-btn {
+            background: #0f5b4a;
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .nav-btn:hover {
+            background: #eab308;
+            color: #064e3b;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        h2 {
+            font-size: 2rem;
+            margin: 1.5rem 0 1rem;
+            border-left: 6px solid #eab308;
+            padding-left: 1rem;
+        }
+        .card {
+            background: white;
+            border-radius: 28px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+        .resource-card {
+            background: #fff7ed;
+            border-radius: 24px;
+            padding: 1rem;
+            text-align: center;
+        }
+        .resource-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+        table {
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #cbd5e1;
+        }
+        th {
+            background: #eab308;
+            color: #064e3b;
+        }
+        .alert-btn {
+            background: #059669;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+            cursor: pointer;
+            margin-top: 0.8rem;
+        }
+        footer {
+            background: #064e3b;
+            color: #bbf7d0;
+            text-align: center;
+            padding: 1.5rem;
+        }
+        @media (max-width: 700px) {
+            .nav-container { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <div class="nav-container">
+        <div class="logo"><h1>🐍 PythonStart</h1></div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-btn">🏠 Главная</a>
+            <a href="basics.html" class="nav-btn">📘 Основы</a>
+            <a href="examples.html" class="nav-btn">💡 Примеры</a>
+            <a href="resources.html" class="nav-btn">📚 Ресурсы</a>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <h2>📚 Лучшие ресурсы для изучения Python</h2>
+    
+    <div class="card-grid">
+        <div class="resource-card">
+            <img src="https://cdn.pixabay.com/photo/2020/04/03/20/47/online-4999737_640.jpg" alt="Онлайн курсы">
+            <h3>Stepik</h3>
+            <p>Курс "Поколение Python" — бесплатно</p>
+            <button class="alert-btn" onclick="alert('Перейди на stepik.org/course/58852')">🔗 Открыть ресурс</button>
+        </div>
+        <div class="resource-card">
+            <img src="https://cdn.pixabay.com/photo/2019/04/05/13/10/books-4105511_640.jpg" alt="Книги">
+            <h3>Книги</h3>
+            <p>"Укус Питона", "Автоматизация рутинных задач"</p>
+            <button class="alert-btn" onclick="alert('Совет: читай и сразу пиши код!')">📖 Совет</button>
+        </div>
+        <div class="resource-card">
+            <img src="https://cdn.pixabay.com/photo/2021/12/15/21/26/code-6872553_640.png" alt="Практика">
+            <h3>Codewars</h3>
+            <p>Тысячи задач с ростом сложности</p>
+            <button class="alert-btn" onclick="alert('Начни с 8 kyu задач')">🧠 Тренироваться</button>
+        </div>
+    </div>
+
+    <!-- Таблица YouTube каналов -->
+    <h2>📺 Полезные YouTube каналы</h2>
+    <div class="card">
+        <table>
+            <tr><th>Канал</th><th>Для кого</th><th>Особенность</th></tr>
+            <tr><td>Тимофей Хирьянов</td><td>Новички</td><td>Лекции МФТИ</td></tr>
+            <tr><td>selfedu</td><td>Начинающие</td><td>Короткие уроки</td></tr>
+            <tr><td>Egoroff Channel</td><td>Опыт 0→100</td><td>Разборы задач</td></tr>
+        </table>
+    </div>
+
+    <!-- Список ссылок -->
+    <div class="card">
+        <h3>🌐 Полезные ссылки (список)</h3>
+        <ul style="margin-left: 1.5rem;">
+            <li>🔹 <strong>Python.org</strong> — официальная документация</li>
+            <li>🔹 <strong>pythontutor.com</strong> — визуализация кода</li>
+            <li>🔹 <strong>replit.com</strong> — онлайн редактор без установки</li>
+            <li>🔹 <strong>t.me/python_ru</strong> — Telegram чат помощи</li>
+        </ul>
+        <button class="alert-btn" onclick="alert('Используй replit для быстрых экспериментов!')">💻 Открыть онлайн-компилятор</button>
+    </div>
+
+    <div class="card">
+        <h3>✅ Чек-лист для успеха:</h3>
+        <ul style="margin-left: 1.5rem;">
+            <li>✔️ Решать минимум 1 задачу в день</li>
+            <li>✔️ Писать код руками, не копировать</li>
+            <li>✔️ Гуглить ошибки (это нормально)</li>
+            <li>✔️ Проект в конце каждой недели</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>📚 Учись, практикуйся, становись профи в Python!</p>
+</footer>
+</body>
+</html>
